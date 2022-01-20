@@ -1,1 +1,7 @@
+* [taj-p](https://github.com/sinisa632/taj-p/wiki)
+* [taj-l](https://github.com/sinisa632/taj-l/wiki)
+* [taj-k](https://github.com/sinisa632/taj-k/wiki)
+* [taj-m](https://github.com/sinisa632/taj-m/wiki)
+* [taj-n](https://github.com/sinisa632/taj-n/wiki)
+* [taj-r](https://github.com/sinisa632/taj-r/wiki)
 * [taj-s](https://github.com/sinisa632/taj-s/wiki)
