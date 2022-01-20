@@ -1,0 +1,1 @@
+[[dwngdāw]] [[t̀āng«d̂wy]]
