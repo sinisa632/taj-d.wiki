@@ -18,33 +18,33 @@ Bth 2
 
 9 læ̂w phra ye ḥo wāh̄̒ phracêā thrng h̄ı̂ [[brrdā]] t̂nmị̂ thī̀ ngām ǹā [[dū]] læa thī̀ h̄emāa s̄ảh̄rạb pĕn xāh̄ār ngxk k̄hụ̂n bn [[p̄hæ̀ndin]] lok mī t̂nmị̂ h̄æ̀ng chīwit xyū̀ th̀āmklāng s̄wn [[d̂wy]] læa mī t̂nmị̂ h̄æ̀ng khwām rū̂ [[dī]] læa rū̂ chạ̀w
 
-10 mī mæ̀n̂ả s̄āy h̄nụ̀ng h̄ịl xxk cāk [[xeden]] rd s̄wn nận cāk thī̀ nạ̀n [[dị̂]] yæk xxk pĕn mæ̀n̂ả s̄ī̀ s̄āy
+10 mī mæ̀n̂ả s̄āy h̄nụ̀ng h̄ịl xxk cāk [[xeden rd]] s̄wn nận cāk thī̀ nạ̀n [[dị̂]] yæk xxk pĕn mæ̀n̂ả s̄ī̀ s̄āy
 
-11 chụ̄̀x k̄hxng mæ̀n̂ả s̄āy thī̀ h̄nụ̀ng khụ̄x pi chon sụ̀ng h̄ịl rxb p̄hæ̀ndin ḥā wi lāh̄̒ thī̀ nạ̀n mī ræ̀ thxngkhả
+11 chụ̄̀x k̄hxng mæ̀n̂ả s̄āy thī̀ h̄nụ̀ng khụ̄x pi chon sụ̀ng h̄ịl rxb [[p̄hæ̀ndin]] ḥā wi lāh̄̒ thī̀ nạ̀n mī ræ̀ thxngkhả
 
 12 thxngkhả thī̀ [[p̄hæ̀ndin]] nận pĕn thxngkhả neụ̄̂x [[dī]] mī yāng mị̂ h̄xm læa phlxy s̄ī n̂ảk̄ĥāw
 
-13 chụ̄̀x mæ̀n̂ả s̄āy thī̀ s̄xng khụ̄x ki ḥon mæ̀n̂ả s̄āy nī̂ dị̂ h̄ịl rxb p̄hæ̀ndin xeṭhixopeīy
+13 chụ̄̀x mæ̀n̂ả s̄āy thī̀ s̄xng khụ̄x ki ḥon mæ̀n̂ả s̄āy nī̂ [[dị̂]] h̄ịl rxb [[p̄hæ̀ndin]] xeṭhixopeīy
 
-14 chụ̄̀x mæ̀n̂ả s̄āy thī̀ s̄ām khụ̄x thị kris̄ sụ̀ng dị̂ h̄ịl pị thāng thiṣ̄ tawạnxxk k̄hxng p̄hæ̀ndin xạs̄ sīreīy læa mæ̀n̂ả s̄āy thī̀ s̄ī̀ khụ̄x yū fe rti s̄
+14 chụ̄̀x mæ̀n̂ả s̄āy thī̀ s̄ām khụ̄x thị kris̄ sụ̀ng [[dị̂]] h̄ịl pị thāng thiṣ̄ tawạnxxk k̄hxng [[p̄hæ̀ndin]] xạs̄ sīreīy læa mæ̀n̂ả s̄āy thī̀ s̄ī̀ khụ̄x yū fe rti s̄
 
-15 phra ye ḥo wāh̄̒ phracêā cụng thrng nả mnus̄ʹy̒ pị xyū̀ nı s̄wn xeden h̄ı̂ thả læa rạks̄ʹā s̄wn
+15 phra ye ḥo wāh̄̒ phracêā cụng thrng nả mnus̄ʹy̒ pị xyū̀ nı s̄wn [[xeden]] h̄ı̂ thả læa rạks̄ʹā s̄wn
 
-16 phra ye ḥo wāh̄̒ phracêā cụng thrng mī phra [[dảrạs̄]] s̄ạ̀ng mnus̄ʹy̒ nận ẁā"brrdā t̂nmị̂ thuk xỳāng nı s̄wn cêā kin [[dị̂ thậngh̄md]]
+16 phra ye ḥo wāh̄̒ phracêā cụng thrng mī phra [[dảrạs̄]] s̄ạ̀ng mnus̄ʹy̒ nận [[ẁā"brrdā]] t̂nmị̂ thuk xỳāng nı s̄wn cêā kin [[dị̂ thậngh̄md]]
 
-17 tæ̀ t̂nmị̂ h̄æ̀ng khwām rū̂ dī læa rū̂ chạ̀w cêā xỳā kin p̄hl cāk t̂n nận [[pĕnxạnk̄hād]] pherāaẁā cêā kin nı wạn [[dı]] cêā ca tāy næ̀ nı wạn nận"
+17 tæ̀ t̂nmị̂ h̄æ̀ng khwām rū̂ [[dī]] læa rū̂ chạ̀w cêā xỳā kin p̄hl cāk t̂n nận [[pĕnxạnk̄hād]] pherāaẁā cêā kin nı wạn [[dı]] cêā ca tāy næ̀ nı wạn nận"
 
 18 phra ye ḥo wāh̄̒ phracêā trạs̄ ẁā"sụ̀ng mnus̄ʹy̒ nận xyū̀ khn [[deīyw]] k̆ mị̀ h̄emāa reā ca s̄r̂āng p̄hū̂ xupt̄hạmp̣h̒ h̄ı̂ k̄heā"
 
-19 phra ye ḥo wāh̄̒ phracêā thrng pận brrdā s̄ạtw̒ nı thùng nā læa [[brrdā]] nk nı xākāṣ̄ cāk [[din]] læ̂w cụng phā mā yạng xādạ m pheụ̄̀x dū ẁā k̄heā ca reīyk chụ̄̀x phwk mạn ẁā xarị [[xādạ m dị̂]] reīyk chụ̄̀x [[brrdā]] s̄ạtw̒ thī̀ mī chīwit xỳāngrị s̄ạtw̒ k̆ mīchụ̄̀x xỳāng nận
+19 phra ye ḥo wāh̄̒ phracêā thrng pận [[brrdā]] s̄ạtw̒ nı thùng nā læa [[brrdā]] nk nı xākāṣ̄ cāk [[din]] læ̂w cụng phā mā yạng [[xādạ m]] pheụ̄̀x [[dū]] ẁā k̄heā ca reīyk chụ̄̀x phwk mạn ẁā xarị [[xādạ m dị̂]] reīyk chụ̄̀x [[brrdā]] s̄ạtw̒ thī̀ mī chīwit xỳāngrị s̄ạtw̒ k̆ mīchụ̄̀x xỳāng nận
 
-20 xādạ m dị̂ tậng chụ̄̀x brrdā s̄ạtw̒ chı̂ ngān brrdā nk nı xākāṣ̄ læa brrdā s̄ạtw̒ nı thùng nā tæ̀ẁā s̄ảh̄rạb xādạ m yạng mị̀ phb p̄hū̂ xupt̄hạmp̣h̒
+20 [[xādạ m dị̂]] tậng chụ̄̀x [[brrdā]] s̄ạtw̒ chı̂ ngān [[brrdā]] nk nı xākāṣ̄ læa [[brrdā]] s̄ạtw̒ nı thùng nā tæ̀ẁā s̄ảh̄rạb [[xādạ m]] yạng mị̀ phb p̄hū̂ xupt̄hạmp̣h̒
 
-21 læ̂w phra ye ḥo wāh̄̒ phracêā thrng krathả h̄ı̂ xādạ m h̄lạb s̄nith læa k̄heā dị̂ h̄lạb s̄nith phraxngkh̒ cụng thrng chạk kradūk sī̀khorng xạn h̄nụ̀ng k̄hxng k̄heā xxk mā læa thrng krathả h̄ı̂ neụ̄̂xthī̀ sī̀khorng tid kạn
+21 læ̂w phra ye ḥo wāh̄̒ phracêā thrng krathả h̄ı̂ [[xādạ m]] h̄lạb s̄nith læa k̄heā [[dị̂]] h̄lạb s̄nith phraxngkh̒ cụng thrng chạk [[kradūk]] sī̀khorng xạn h̄nụ̀ng k̄hxng k̄heā xxk mā læa thrng krathả h̄ı̂ neụ̄̂xthī̀ sī̀khorng [[tid]] kạn
 
-22 kradūk sī̀khorng sụ̀ng phra ye ḥo wāh̄̒ phracêā dị̂ thrng chạk cāk chāy nận phraxngkh̒ thrng s̄r̂āng h̄ı̂ pĕn h̄ỵing khn h̄nụ̀ng læa thrng nả ṭhex mā h̄ı̂ chāy nận
+22 [[kradūk]] sī̀khorng sụ̀ng phra ye ḥo wāh̄̒ phracêā [[dị̂]] thrng chạk cāk chāy nận phraxngkh̒ thrng s̄r̂āng h̄ı̂ pĕn h̄ỵing khn h̄nụ̀ng læa thrng nả ṭhex mā h̄ı̂ chāy nận
 
-23 xādạ m cụng ẁā"bạdnī̂ nī̀ pĕnk ra dūk cāk [[kradūk]] k̄hxng reā læa neụ̄̂x cāk neụ̄̂x k̄hxng reā ca t̂xng reīyk ṭhex ẁā h̄ỵing pherāaẁā h̄ỵing nī̂ xxk mā cāk chāy
+23 [[xādạ m]] cụng [[ẁā"bạdnī̂]] nī̀ pĕnk ra [[dūk]] cāk [[kradūk]] k̄hxng reā læa neụ̄̂x cāk neụ̄̂x k̄hxng reā ca t̂xng reīyk ṭhex ẁā h̄ỵing pherāaẁā h̄ỵing nī̂ xxk mā cāk chāy
 
 24 h̄etu c̄hanận p̄hū̂chāy ca cāk [[bidā mārdā]] k̄hxng k̄heā ca pị p̄hūkphạn xyū̀ kạb p̣hrryā læa k̄heā thậng s̄xng ca pĕn neụ̄̂x xạn [[deīywkạn]]"
 
