@@ -44,7 +44,7 @@ ngū nận pĕn s̄ạtw̒ thī̀ [[c̄hlād]] kẁā [[brrdā]] s̄ạtw̒ nı 
 
 21 phra ye ḥo wāh̄̒ phracêā thrng thả s̄eụ̄̂x khlum [[d̂wy]] h̄nạng s̄ạtw̒ kæ̀ [[xādạ m]] læa p̣hrryā læa s̄wm s̄ı̀ h̄ı̂ k̄heā thậng s̄xng [00077]
 
-22 phra ye ḥo wāh̄̒ phracêā trạs̄ [[ẁā"dūt̄heid]] mnus̄ʹy̒ klāy mā pĕn h̄emụ̄xn p̄hū̂ h̄nụ̀ng nı phwk reā thī̀ rū̂cạk khwām [[dī]] læa khwām chạ̀w bạdnī̂ kerng ẁā k̄heā yụ̄̀nmụ̄x pị h̄yib p̄hl cāk t̂nmị̂ h̄æ̀ng chīwit mā kin d̂wy kạn læa mī chīwit ni rạn [[dr̒]] [[tlxd]] pị" 00078
+22 phra ye ḥo wāh̄̒ phracêā trạs̄ [[ẁā"dūt̄heid]] mnus̄ʹy̒ klāy mā pĕn h̄emụ̄xn p̄hū̂ h̄nụ̀ng nı phwk reā thī̀ rū̂cạk khwām [[dī]] læa khwām chạ̀w bạdnī̂ kerng ẁā k̄heā yụ̄̀nmụ̄x pị h̄yib p̄hl cāk t̂nmị̂ h̄æ̀ng chīwit mā kin d̂wy kạn læa mī chīwit ni rạn [[dr̒ tlxd]] pị" 00078
 
 23 h̄etu c̄ha nận phra ye ḥo wāh̄̒ phracêā cụng thrng h̄ı̂ k̄heā xxk pị cāk s̄wn [[xeden]] pheụ̄̀x thả rị̀ t̄hịnā cāk thī̀ k̄heā kảneid mā nận [00079]
 
